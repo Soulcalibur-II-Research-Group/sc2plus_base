@@ -160,14 +160,14 @@
 0x1DE,fighter\astaroth\jp\C03.dtp
 0x1DF,fighter\astaroth\jp\C04.dtp
 0x1E0,fighter\astaroth\jp\C05.dtp
-0x1E0,fighter\astaroth\jp\C06.dtp
-#0x1E0,fighter\astaroth\jp\C07.dtp
+0x1E1,fighter\astaroth\jp\C06.dtp
+#0x1E2,fighter\astaroth\jp\C07.dtp
 #en
-0x1E0,fighter\astaroth\en\C03.dtp
-0x1E0,fighter\astaroth\en\C04.dtp
-0x1E0,fighter\astaroth\en\C05.dtp
-0x1E0,fighter\astaroth\en\C06.dtp
-#0x1E0,fighter\astaroth\en\C07.dtp
+0x1E6,fighter\astaroth\en\C03.dtp
+0x1E7,fighter\astaroth\en\C04.dtp
+0x1E8,fighter\astaroth\en\C05.dtp
+0x1E9,fighter\astaroth\en\C06.dtp
+#0x1EA,fighter\astaroth\en\C07.dtp
 
 #Cervantes
 #jp
@@ -320,13 +320,13 @@
 0x3F2,fighter\link\motion\battle.dtp
 0x3F3,fighter\link\motion\weapon_demo.dtp
 #Audio
-0x3F4,fighter\link\audio\A00.dtp
-0x3F5,fighter\link\audio\A01.dtp
-0x3F6,fighter\link\audio\A02.dtp
-0x3F7,fighter\link\audio\A03.dtp
-0x3F8,fighter\link\audio\A04.dtp
-0x3F9,fighter\link\audio\A05.dtp
-0x3FA,fighter\link\audio\A06.dtp
+0x3F4,fighter\link\audio\A00.mmx
+0x3F5,fighter\link\audio\A01.mmx
+0x3F6,fighter\link\audio\A02.mmx
+0x3F7,fighter\link\audio\A03.mmx
+0x3F8,fighter\link\audio\A04.mmx
+0x3F9,fighter\link\audio\A05.mmx
+0x3FA,fighter\link\audio\A06.mmx
 
 #Heihachi heihachi
 #jp
@@ -364,10 +364,10 @@
 0x415,fighter\heihachi\motion\battle.dtp
 0x416,fighter\heihachi\motion\weapon_demo.dtp
 #Audio
-0x417,fighter\heihachi\audio\A00.dtp
-0x418,fighter\heihachi\audio\A01.dtp
-0x419,fighter\heihachi\audio\A02.dtp
-0x41A,fighter\heihachi\audio\A03.dtp
-0x41B,fighter\heihachi\audio\A04.dtp
-0x41C,fighter\heihachi\audio\A05.dtp
-0x41D,fighter\heihachi\audio\A06.dtp
+0x417,fighter\heihachi\audio\A00.mmx
+0x418,fighter\heihachi\audio\A01.mmx
+0x419,fighter\heihachi\audio\A02.mmx
+0x41A,fighter\heihachi\audio\A03.mmx
+0x41B,fighter\heihachi\audio\A04.mmx
+0x41C,fighter\heihachi\audio\A05.mmx
+0x41D,fighter\heihachi\audio\A06.mmx
